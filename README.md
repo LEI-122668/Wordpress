@@ -7,10 +7,8 @@ Ficha 6 de Engenharia de Software · ISCTE-IUL · 2026/2027
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/cv-escuro.png">
-  <img src="docs/cv-claro.png" alt="Página do CV no WordPress" width="760">
-</picture>
+<img src="docs/cv-claro.png#gh-light-mode-only" alt="Página do CV no WordPress" width="760">
+<img src="docs/cv-escuro.png#gh-dark-mode-only" alt="Página do CV no WordPress (modo escuro)" width="760">
 
 <sub>O CV tem modo escuro e um botão para o descarregar em PDF.</sub>
 
